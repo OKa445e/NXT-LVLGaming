@@ -10,6 +10,8 @@ export const siteDetails = {
   openingHours: "",
   mapsUrl:
     "https://www.google.com/maps/search/?api=1&query=Rishab+Homes%2C+4%2F13%2C+Sector+2%2C+Rajendra+Nagar%2C+Sahibabad%2C+Ghaziabad%2C+Uttar+Pradesh+201005",
+  googleBusinessUrl: "https://share.google/22GQX799ruT4KWbX5",
+  googleReviewUrl: "https://g.page/r/CR0mDoB1RhX9EBM/review",
   instagramUrl: "https://www.instagram.com/next_lvl_gamers/",
   email: "nextlvlgaming2026@gmail.com",
 };

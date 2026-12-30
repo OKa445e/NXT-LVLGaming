@@ -1,6 +1,7 @@
 import { useMemo } from 'react'
 import { motion, useReducedMotion, useScroll, useTransform } from 'motion/react'
 import { ArrowDown, ArrowRight, ArrowUpRight, CarFront, Gamepad2, Monitor, Sparkles, UsersRound } from 'lucide-react'
+import { siteDetails } from '../site'
 
 function Particles() {
   const dots = useMemo(() => Array.from({ length: 34 }, (_, index) => ({
@@ -59,11 +60,17 @@ export default function HeroSection() {
   const heroY = useTransform(scrollYProgress, [0, 0.6], [0, 130])
 
   return (
+    //Hero-section
     <section className="hero-section" id="home">
       <Particles />
       <div className="hero-scanline" />
       <div className="hero-shell">
         <div className="hero-copy">
+          <nav className="hero-social-links" aria-label="Google and social links">
+            <a href={siteDetails.googleReviewUrl} target="_blank" rel="noreferrer">GOOGLE REVIEWS <ArrowUpRight size={13} /></a>
+            <a href={siteDetails.googleBusinessUrl} target="_blank" rel="noreferrer">GOOGLE PROFILE <ArrowUpRight size={13} /></a>
+            <a href={siteDetails.instagramUrl} target="_blank" rel="noreferrer">INSTAGRAM <ArrowUpRight size={13} /></a>
+          </nav>
           <motion.div className="status-pill" initial={{ opacity: 0, y: 18 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.12 }}><span className="live-pulse" /> YOUR NEW PLAYER TWO SPOT</motion.div>
           <motion.p className="hero-kicker" initial={{ opacity: 0, x: -22 }} animate={{ opacity: 1, x: 0 }} transition={{ delay: 0.2 }}>GAMING CAFE <i /> ESPORTS <i /> COMMUNITY</motion.p>
           <motion.h1 className="hero-title" initial={{ opacity: 0, y: 28 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.8, delay: 0.25 }}>NEXT<br /><span className="glitch-word" data-text="LVL">LVL</span></motion.h1>
