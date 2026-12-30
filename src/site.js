@@ -6,7 +6,7 @@ export const siteDetails = {
   secondaryPhone: "7428771081",
   whatsappNumber: "919990870608",
   address:
-    "Rishab Homes, 4/13, Sector 2, Rajendra Nagar, Sahibabad, Ghaziabad, Uttar Pradesh 201005",
+    "Address: Rishab Homes, 4/13, Sector 5, Rajendra Nagar, Sahibabad, Ghaziabad, Uttar Pradesh 201005",
   openingHours: "",
   mapsUrl:
     "https://www.google.com/maps/search/?api=1&query=Rishab+Homes%2C+4%2F13%2C+Sector+2%2C+Rajendra+Nagar%2C+Sahibabad%2C+Ghaziabad%2C+Uttar+Pradesh+201005",
